@@ -1,7 +1,4 @@
 # Tempest Integration for Home Assistant
-
-[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
-
 Home Assistant integration for Tempest using local UDP and REST API
 
 <p align="center">
